@@ -1,0 +1,55 @@
+/* nodes.css */
+
+/* Base node container */
+.node {
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 13px;
+}
+
+/* Node header */
+.node-header {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+/* Node content */
+.node-content label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+.node-content input,
+.node-content select,
+.node-content textarea {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 12px;
+}
+
+.node-content textarea {
+  line-height: 1.4;
+}
+
+/* React Flow handles */
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #2563eb;
+  border: 2px solid white;
+}
+
+/* Handle hover */
+.react-flow__handle:hover {
+  background: #1d4ed8;
+}

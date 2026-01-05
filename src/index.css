@@ -1,0 +1,93 @@
+/* Global */
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f8fafc;
+  margin: 0;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #0f172a;
+  border-bottom: 1px solid #1e293b;
+}
+
+.toolbar button {
+  background: #1e293b;
+  color: #e5e7eb;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: grab;
+  font-size: 14px;
+}
+
+.toolbar button:hover {
+  background: #334155;
+}
+
+/* Node base */
+.node {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  min-width: 220px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e5e7eb;
+}
+
+/* Node header */
+.node-header {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+/* Node content */
+.node-content {
+  font-size: 13px;
+  color: #475569;
+}
+
+/* Inputs */
+.node input,
+.node select {
+  width: 100%;
+  padding: 6px 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 13px;
+}
+
+/* Color accents */
+.node.input { border-left: 4px solid #3b82f6; }
+.node.output { border-left: 4px solid #22c55e; }
+.node.text { border-left: 4px solid #a855f7; }
+.node.llm { border-left: 4px solid #f97316; }
+.node.math { border-left: 4px solid #06b6d4; }
+.node.merge { border-left: 4px solid #6366f1; }
+.node.condition { border-left: 4px solid #ef4444; }
+.node.delay { border-left: 4px solid #eab308; }
+.node.logger { border-left: 4px solid #64748b; }
+
+/* Submit button */
+.submit-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #1d4ed8;
+}
